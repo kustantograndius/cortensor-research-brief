@@ -11,6 +11,10 @@ Built for **Cortensor Hackathon #5** (DoraHacks). First working run:
 SUPPORTED** (claim↔source token overlap 0.73–0.80). A captured example
 output lives in `examples/brief.md` / `examples/brief.json`.
 
+## Demo
+
+**Watch the 2:53 demo video:** https://vimeo.com/1255687050 — a real model-backed run recorded 16 Dec 2026 (question: "What is OpenMinion and what does it provide to agent builders?"). The run produced 5 findings, **5/5 locally verified SUPPORTED** (claim↔source overlap 0.46–0.90), with `openminion doctor --check-turn` at 24 OK / 3 warn / 0 fail the same day. Full captured output: `evidence/demo-20261216/` (`brief.md`, `brief.json`, `run-20261216.log`).
+
 ## What the agent does
 
 1. **Research (stage 1, tools + free text)** — an OpenMinion `Agent` with
@@ -149,7 +153,7 @@ fetched no sources.
 | `.openminion/agents.json` | Provider/agent config (no secrets; key via env var) |
 | `requirements.txt` | Pinned dependencies (`openminion==0.1.22`) |
 | `FEEDBACK.md` | "Building Blocks Tested" + "What We Learned" log (submission note) |
-| `evidence/` | Captured runs: the first successful run + three preserved failed attempts |
+| `evidence/` | Captured runs: first run + failed attempts + the 16 Dec 2026 demo run (`demo-20261216/`) |
 | `examples/` | Example output (`brief.md`, `brief.json`) from the first run |
 | `DEMO.md` | Script for the 1–5 minute demo video |
 
